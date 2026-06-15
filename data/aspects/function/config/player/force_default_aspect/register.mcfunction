@@ -74,7 +74,7 @@ data modify storage aspectlib:cache temp.config set value {namespace:"aspects",t
 # Define Default value
 scoreboard players set #aspectlib aspectlib.temp -2
 # Define MIN value
-scoreboard players set #aspects aspects.config.player.force_default_aspect.min_value -1
+# scoreboard players set #aspects aspects.config.player.force_default_aspect.min_value -2
 
 # Generic REGISTER_CONFIG logic
 function aspectlib:config/_macros/register_config with storage aspectlib:cache temp.config
