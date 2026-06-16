@@ -429,17 +429,6 @@
                                                 "translate": "badge_details.aspects.effect.attribute",
                                                 "color": "red",
                                                 "with": [
-                                                    "-20%",
-                                                    {
-                                                        "translate": "attribute.name.max_health"
-                                                    }
-                                                ]
-                                            },
-                                            "\n",
-                                            {
-                                                "translate": "badge_details.aspects.effect.attribute",
-                                                "color": "red",
-                                                "with": [
                                                     "-10%",
                                                     {
                                                         "translate": "attribute.name.max_health"
