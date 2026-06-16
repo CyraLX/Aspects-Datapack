@@ -147,7 +147,7 @@
                                                             },
                                                             " ",
                                                             {
-                                                                "translate": "badge_details.aspects.modifier.multiplicitive"
+                                                                "translate": "badge_details.aspects.modifier.multiplicative"
                                                             }
                                                         ]
                                                     }
@@ -352,7 +352,7 @@
                                                             },
                                                             " ",
                                                             {
-                                                                "translate": "badge_details.aspects.modifier.multiplicitive"
+                                                                "translate": "badge_details.aspects.modifier.multiplicative"
                                                             }
                                                         ]
                                                     }
