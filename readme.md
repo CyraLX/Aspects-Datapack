@@ -54,6 +54,7 @@ Each Aspect grants:
 | **Rascal** | - Much smaller, around 1.2 Blocks, but has less health<br>- Less attack reach, more block reach<br>- Stronger and faster in the dark, but reverse in the light | - Teleport down to below underground cave |
 | **Rotten** | - Cannot drown, but is vulnerable to Smite<br>- Weaker in sunlight and when unprovoked <br>- Much slower in water, but has natural armor | - Summon multiple Zombified Piglin for protection |
 | **Arachnid** | - Vulnerable to Bane of Arthropods and has less health<br>- Jumps higher and can land safely from higher distances <br>- Can climb almost any surface as if it was a ladder <br>- Can also climb across ceilings <br>- Gains resistance while inside cobwebs | - Create/remove a set of cobwebs on themselves <br>- Launch self from scaled walls in a viewing direction |
+| **Oozeling** | - Extremely bouncy and can be knocked around easier<br>- Jumps higher and even more so when sneaking <br>- Armor is less effective | - Amplifies bounciness and becomes easier to be knocked around |
 
 *... and potentially more in future updates!*
 
