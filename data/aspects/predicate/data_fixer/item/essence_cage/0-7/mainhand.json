@@ -1,14 +1,11 @@
 {
-    "condition": "minecraft:all_of",
+    "type": "minecraft:all_of",
     "terms": [
+        "aspects:item/essence_cage/is_in_mainhand",
         {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/is_in_mainhand"
-        },
-        {
-            "condition": "minecraft:inverted",
+            "type": "minecraft:inverted",
             "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                     "equipment": {

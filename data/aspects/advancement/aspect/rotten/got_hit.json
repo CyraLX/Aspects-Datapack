@@ -3,12 +3,7 @@
         "entity_hurt_player": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/rotten/is_active"
-                    }
-                ],
+                "player": "aspects:aspect/rotten/is_active",
                 "damage": {
                     "source_entity": {}
                 }

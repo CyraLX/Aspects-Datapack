@@ -27,17 +27,12 @@
         "took_sharp_fall_damage": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/feline/is_active"
-                    }
-                ],
+                "player": "aspects:aspect/feline/is_active",
                 "damage": {
                     "type": {
                         "tags": [
                             {
-                                "id": "aspects:aspect/feline/fall_sharp",
+                                "id": "#aspects:aspect/feline/fall_sharp",
                                 "expected": true
                             }
                         ]

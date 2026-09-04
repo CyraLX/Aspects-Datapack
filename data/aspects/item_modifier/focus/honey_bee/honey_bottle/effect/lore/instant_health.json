@@ -1,13 +1,16 @@
-[
-  {
-    "function": "minecraft:set_lore",
-    "lore": [
-      {
-        "translate": "effect.minecraft.instant_health",
-        "color": "blue",
-        "italic": false
-      }
-    ],
-    "mode": "replace_all"
-  }
-]
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_lore",
+            "lore": [
+                {
+                    "translate": "effect.minecraft.instant_health",
+                    "color": "blue",
+                    "italic": false
+                }
+            ],
+            "mode": "replace_all"
+        }
+    ]
+}

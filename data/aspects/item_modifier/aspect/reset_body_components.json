@@ -1,30 +1,33 @@
-[
-    {
-        "function": "minecraft:set_components",
-        "components": {
-            "minecraft:equippable": {
-                "slot": "body",
-                "equip_sound": "minecraft:entity.experience_orb.pickup",
-                "allowed_entities": "minecraft:player",
-                "dispensable": false,
-                "swappable": false,
-                "damage_on_hurt": false,
-                "equip_on_interact": false
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_components",
+            "components": {
+                "minecraft:equippable": {
+                    "slot": "body",
+                    "equip_sound": "minecraft:entity.experience_orb.pickup",
+                    "allowed_entities": "minecraft:player",
+                    "dispensable": false,
+                    "swappable": false,
+                    "damage_on_hurt": false,
+                    "equip_on_interact": false
+                }
             }
-        }
-    },
-    {
-        "function": "minecraft:copy_custom_data",
-        "source": {
-            "type": "minecraft:storage",
-            "source": "aspectlib:constant"
         },
-        "ops": [
-            {
-                "source": "empty",
-                "target": "aspects",
-                "op": "replace"
-            }
-        ]
-    }
-]
+        {
+            "type": "minecraft:copy_custom_data",
+            "source": {
+                "type": "minecraft:storage",
+                "source": "aspectlib:constant"
+            },
+            "ops": [
+                {
+                    "source": "empty",
+                    "target": "aspects",
+                    "op": "replace"
+                }
+            ]
+        }
+    ]
+}

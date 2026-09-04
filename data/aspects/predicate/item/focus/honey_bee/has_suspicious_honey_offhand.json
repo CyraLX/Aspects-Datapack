@@ -1,20 +1,23 @@
-[
-  {
-    "condition": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
-      "equipment": {
-        "offhand": {
-          "items": "minecraft:honey_bottle",
-          "predicates": {
-            "minecraft:custom_data": {
-              "aspects": {
-                "honey_bee": {}
-              }
+{
+    "type": "minecraft:all_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "equipment": {
+                    "offhand": {
+                        "items": "minecraft:honey_bottle",
+                        "predicates": {
+                            "minecraft:custom_data": {
+                                "aspects": {
+                                    "honey_bee": {}
+                                }
+                            }
+                        }
+                    }
+                }
             }
-          }
         }
-      }
-    }
-  }
-]
+    ]
+}

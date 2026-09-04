@@ -27,22 +27,15 @@
         "place_soul_light": {
             "trigger": "minecraft:placed_block",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/rascal/is_active"
-                    }
-                ],
-                "location": [
-                    {
-                        "condition": "minecraft:location_check",
-                        "predicate": {
-                            "block": {
-                                "blocks": "#aspects:advancement/gameplay/aspect/rascal/is_soul_light"
-                            }
+                "player": "aspects:aspect/rascal/is_active",
+                "location": {
+                    "type": "minecraft:location_check",
+                    "predicate": {
+                        "block": {
+                            "blocks": "#aspects:advancement/gameplay/aspect/rascal/is_soul_light"
                         }
                     }
-                ]
+                }
             }
         }
     },

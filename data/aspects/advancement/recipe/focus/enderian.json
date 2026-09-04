@@ -7,7 +7,7 @@
         "has_the_recipe": {
             "trigger": "minecraft:recipe_unlocked",
             "conditions": {
-                "recipe": "aspects:focus/enderian"
+                "recipes": "aspects:focus/enderian"
             }
         }
     },

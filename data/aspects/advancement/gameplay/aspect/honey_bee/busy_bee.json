@@ -30,21 +30,21 @@
         "suspicious_honey_27_stacks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/honey_bee/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.honey_bee.created_honey_bottles": {
-                                "min": 432
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/honey_bee/is_active",
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "aspects.honey_bee.created_honey_bottles": {
+                                    "min": 432
+                                }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         }
     },

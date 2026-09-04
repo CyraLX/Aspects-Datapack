@@ -34,7 +34,7 @@
                 "affected": "victim",
                 "enchanted": "attacker",
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                         "nbt": "{Health: 0.0f}"
@@ -49,19 +49,19 @@
         "minecraft:tick": [
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 20
                             }
                         },
                         {
-                            "condition": "minecraft:inverted",
+                            "type": "minecraft:inverted",
                             "term": {
-                                "condition": "minecraft:entity_scores",
+                                "type": "minecraft:entity_scores",
                                 "entity": "this",
                                 "scores": {
                                     "aspects.aspect.rotten.summon_owner_id": {
@@ -85,17 +85,17 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 2
                             }
                         },
                         {
-                            "condition": "minecraft:entity_scores",
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
                             "scores": {
                                 "aspects.aspect.rotten.summon_variant": 1
@@ -126,17 +126,17 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 2
                             }
                         },
                         {
-                            "condition": "minecraft:entity_scores",
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
                             "scores": {
                                 "aspects.aspect.rotten.summon_variant": 2
@@ -167,17 +167,17 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 2
                             }
                         },
                         {
-                            "condition": "minecraft:entity_scores",
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
                             "scores": {
                                 "aspects.aspect.rotten.summon_variant": 3
@@ -208,17 +208,17 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 10
                             }
                         },
                         {
-                            "condition": "minecraft:entity_scores",
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
                             "scores": {
                                 "aspects.aspect.rotten.summon_variant": 3
@@ -272,19 +272,19 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 2
                             }
                         },
                         {
-                            "condition": "minecraft:inverted",
+                            "type": "minecraft:inverted",
                             "term": {
-                                "condition": "minecraft:entity_scores",
+                                "type": "minecraft:entity_scores",
                                 "entity": "this",
                                 "scores": {
                                     "aspects.aspect.rotten.summon_variant": {

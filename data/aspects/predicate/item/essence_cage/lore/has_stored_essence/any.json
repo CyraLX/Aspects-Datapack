@@ -1,77 +1,23 @@
 {
-    "condition": "any_of",
+    "type": "any_of",
     "terms": [
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/apex"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/aquatic"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/beast"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/bug"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/dark"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/ethereal"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/feline"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/fire"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/flying"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/humanoid"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/ice"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/normal"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/ooze"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/plant"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/steel"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/undead"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/void"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/lore/has_stored_essence/wild"
-        }
+        "aspects:item/essence_cage/lore/has_stored_essence/apex",
+        "aspects:item/essence_cage/lore/has_stored_essence/aquatic",
+        "aspects:item/essence_cage/lore/has_stored_essence/beast",
+        "aspects:item/essence_cage/lore/has_stored_essence/bug",
+        "aspects:item/essence_cage/lore/has_stored_essence/dark",
+        "aspects:item/essence_cage/lore/has_stored_essence/ethereal",
+        "aspects:item/essence_cage/lore/has_stored_essence/feline",
+        "aspects:item/essence_cage/lore/has_stored_essence/fire",
+        "aspects:item/essence_cage/lore/has_stored_essence/flying",
+        "aspects:item/essence_cage/lore/has_stored_essence/humanoid",
+        "aspects:item/essence_cage/lore/has_stored_essence/ice",
+        "aspects:item/essence_cage/lore/has_stored_essence/normal",
+        "aspects:item/essence_cage/lore/has_stored_essence/ooze",
+        "aspects:item/essence_cage/lore/has_stored_essence/plant",
+        "aspects:item/essence_cage/lore/has_stored_essence/steel",
+        "aspects:item/essence_cage/lore/has_stored_essence/undead",
+        "aspects:item/essence_cage/lore/has_stored_essence/void",
+        "aspects:item/essence_cage/lore/has_stored_essence/wild"
     ]
 }

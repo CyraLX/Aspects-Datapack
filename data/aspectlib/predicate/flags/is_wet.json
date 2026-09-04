@@ -1,13 +1,7 @@
 {
-    "condition": "minecraft:any_of",
+    "type": "minecraft:any_of",
     "terms": [
-        {
-            "condition": "minecraft:reference",
-            "name": "aspectlib:flags/is_in_water"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspectlib:flags/is_in_rain"
-        }
+        "aspectlib:flags/is_in_water",
+        "aspectlib:flags/is_in_rain"
     ]
 }

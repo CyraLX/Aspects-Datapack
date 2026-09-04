@@ -1,0 +1,26 @@
+{
+    "condition": "minecraft:all_of",
+    "terms": [
+        {
+            "condition": "minecraft:reference",
+            "name":"aspectlib:flags/is_raining"
+        },
+        {
+            "condition": "minecraft:reference",
+            "name":"aspectlib:flags/is_exposed_to_sky"
+        },
+        {
+            "condition": "minecraft:reference",
+            "name":"aspectlib:dimension/flags/has_weather_cycle"
+        },
+        {
+            "condition": "minecraft:inverted",
+            "term": {
+                "condition": "minecraft:location_check",
+                "predicate": {
+                    "biomes": "#aspectlib:no_rain"
+                }
+            }
+        }
+    ]
+}

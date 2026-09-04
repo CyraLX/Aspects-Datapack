@@ -1,16 +1,10 @@
 {
-    "condition": "minecraft:all_of",
+    "type": "minecraft:all_of",
     "terms": [
         {
-            "condition": "minecraft:inverted",
-            "term": {
-                "condition": "minecraft:reference",
-                "name": "aspects:aspect/arachnid/climb/state/up"
-            }
+            "type": "minecraft:inverted",
+            "term": "aspects:aspect/arachnid/climb/state/up"
         },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:aspect/arachnid/climb/is_touching_wall/any"
-        }
+        "aspects:aspect/arachnid/climb/is_touching_wall/any"
     ]
 }

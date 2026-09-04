@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "player_hurt_entity": {
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:reference",
+                        "name": "aspects:aspect/feline/is_active"
+                    }
+                ],
+                "damage": {
+                    "type": {
+                        "is_direct": true
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "aspects:aspect/feline/predator/hit_target"
+    },
+    "parent": "aspects:root"
+}

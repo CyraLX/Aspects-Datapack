@@ -1,16 +1,14 @@
-[
-    {
-        "function": "minecraft:copy_custom_data",
-        "source": {
-            "type": "minecraft:storage",
-            "source": "aspectlib:cache"
-        },
-        "ops": [
-            {
-                "source": "temp.essence_cage",
-                "target": "aspects.essence_cage",
-                "op": "replace"
-            }
-        ]
-    }
-]
+{
+    "type": "minecraft:copy_custom_data",
+    "source": {
+        "type": "minecraft:storage",
+        "source": "aspectlib:cache"
+    },
+    "ops": [
+        {
+            "source": "temp.essence_cage",
+            "target": "aspects.essence_cage",
+            "op": "replace"
+        }
+    ]
+}

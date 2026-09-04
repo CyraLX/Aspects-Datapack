@@ -26,89 +26,89 @@
         "attack_merling_with_impaling": {
             "trigger": "minecraft:player_hurt_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ],
-                "entity": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                    ]
+                },
+                "entity": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         },
         "hurt_by_merling_with_impaling": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "damage": {
                     "source_entity": {
                         "equipment": {
@@ -141,140 +141,146 @@
         "attack_drowned_with_impaling_mainhand": {
             "trigger": "minecraft:player_hurt_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ],
-                "entity": [
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "minecraft:entity_type": "minecraft:drowned",
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                    ]
+                },
+                "entity": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "minecraft:entity_type": "minecraft:drowned",
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         },
         "attack_drowned_with_impaling_offhand": {
             "trigger": "minecraft:player_hurt_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ],
-                "entity": [
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "minecraft:entity_type": "minecraft:drowned",
-                            "equipment": {
-                                "offhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                    ]
+                },
+                "entity": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "minecraft:entity_type": "minecraft:drowned",
+                                "equipment": {
+                                    "offhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ]
+                    ]
+                }
             }
         },
         "hurt_by_drowned_with_impaling_mainhand": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "damage": {
                     "source_entity": {
                         "minecraft:entity_type": "minecraft:drowned",
@@ -299,32 +305,32 @@
         "hurt_by_drowned_with_impaling_offhand": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/merling/is_active"
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "mainhand": {
-                                    "predicates": {
-                                        "minecraft:enchantments": [
-                                            {
-                                                "enchantments": "minecraft:impaling",
-                                                "levels": {
-                                                    "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/merling/is_active",
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "minecraft:impaling",
+                                                    "levels": {
+                                                        "min": 1
+                                                    }
                                                 }
-                                            }
-                                        ]
+                                            ]
+                                        }
                                     }
                                 }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "damage": {
                     "source_entity": {
                         "minecraft:entity_type": "minecraft:drowned",

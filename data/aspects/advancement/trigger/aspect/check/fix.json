@@ -3,20 +3,18 @@
         "triggered": {
             "trigger": "minecraft:tick",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:inverted",
-                        "term": {
-                            "condition": "minecraft:entity_scores",
-                            "entity": "this",
-                            "scores": {
-                                "aspect.check": {
-                                    "min": 0
-                                }
+                "player": {
+                    "type": "minecraft:inverted",
+                    "term": {
+                        "type": "minecraft:entity_scores",
+                        "entity": "this",
+                        "scores": {
+                            "aspect.check": {
+                                "min": 0
                             }
                         }
                     }
-                ]
+                }
             }
         }
     },

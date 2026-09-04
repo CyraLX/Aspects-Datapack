@@ -1,68 +1,68 @@
-[
-    {
-        "function": "minecraft:reference",
-        "name": "aspects:wings_dummy"
-    },
-    {
-        "function": "minecraft:set_components",
-        "components": {
-            "minecraft:max_damage": 1200,
-            "minecraft:enchantments": {
-                "aspects:aspect/elytrian/wings": 1
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        "aspects:wings_dummy",
+        {
+            "type": "minecraft:set_components",
+            "components": {
+                "minecraft:max_damage": 1200,
+                "minecraft:enchantments": {
+                    "aspects:aspect/elytrian/wings": 1
+                }
             }
+        },
+        {
+            "type": "minecraft:set_name",
+            "entity": "this",
+            "target": "item_name",
+            "name": [
+                {
+                    "translate": "item.aspects.wings.elytrian"
+                }
+            ]
+        },
+        {
+            "type": "minecraft:set_lore",
+            "entity": "this",
+            "mode": "replace_all",
+            "lore": [
+                "",
+                {
+                    "translate": "item.modifiers.chest",
+                    "color": "gray",
+                    "italic": false
+                },
+                {
+                    "text": "",
+                    "color": "blue",
+                    "italic": false,
+                    "extra": [
+                        {
+                            "translate": "item.aspects.wings.generic.mending"
+                        }
+                    ]
+                },
+                {
+                    "text": "",
+                    "color": "blue",
+                    "italic": false,
+                    "extra": [
+                        {
+                            "translate": "item.aspects.wings.elytrian.sneak_gravity",
+                            "color": "blue",
+                            "italic": false,
+                            "with": [
+                                {
+                                    "translate": "key.sneak"
+                                },
+                                {
+                                    "keybind": "key.sneak"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
         }
-    },
-    {
-        "function": "minecraft:set_name",
-        "entity": "this",
-        "target": "item_name",
-        "name": [
-            {
-                "translate": "item.aspects.wings.elytrian"
-            }
-        ]
-    },
-    {
-        "function": "minecraft:set_lore",
-        "entity": "this",
-        "mode": "replace_all",
-        "lore": [
-            "",
-            {
-                "translate": "item.modifiers.chest",
-                "color": "gray",
-                "italic": false
-            },
-            {
-                "text": "",
-                "color": "blue",
-                "italic": false,
-                "extra": [
-                    {
-                        "translate": "item.aspects.wings.generic.mending"
-                    }
-                ]
-            },
-            {
-                "text": "",
-                "color": "blue",
-                "italic": false,
-                "extra": [
-                    {
-                        "translate": "item.aspects.wings.elytrian.sneak_gravity",
-                        "color": "blue",
-                        "italic": false,
-                        "with": [
-                            {
-                                "translate": "key.sneak"
-                            },
-                            {
-                                "keybind": "key.sneak"
-                            }
-                        ]
-                    }
-                ]
-            }
-        ]
-    }
-]
+    ]
+}

@@ -3,21 +3,21 @@
         "damaged_by_sponge": {
             "trigger": "minecraft:entity_hurt_player",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect_group/is_moisture_dependant"
-                    },
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.aspect_group.moisture_dependant.current": {
-                                "min": 1
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect_group/is_moisture_dependant",
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "aspects.aspect_group.moisture_dependant.current": {
+                                    "min": 1
+                                }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "damage": {
                     "source_entity": {
                         "equipment": {

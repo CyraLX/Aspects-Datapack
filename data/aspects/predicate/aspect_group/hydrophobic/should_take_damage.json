@@ -1,16 +1,10 @@
 {
-    "condition": "minecraft:all_of",
+    "type": "minecraft:all_of",
     "terms": [
+        "aspectlib:flags/is_wet",
         {
-            "condition": "minecraft:reference",
-            "name": "aspectlib:flags/is_wet"
-        },
-        {
-            "condition": "minecraft:inverted",
-            "term": {
-                "condition": "minecraft:reference",
-                "name": "aspectlib:has_vehicle_dismounts_underwater"
-            }
+            "type": "minecraft:inverted",
+            "term": "aspectlib:has_vehicle_dismounts_underwater"
         }
     ]
 }

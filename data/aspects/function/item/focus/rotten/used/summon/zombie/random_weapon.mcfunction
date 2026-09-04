@@ -5,12 +5,12 @@ item replace entity @s weapon.mainhand with minecraft:jigsaw[minecraft:enchantme
 
 # Change item model based on random number
 ## Weapons
-execute if score #aspects aspectlib.temp matches 1..200 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_axe"}}
-execute if score #aspects aspectlib.temp matches 201..300 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_shovel"}}
-execute if score #aspects aspectlib.temp matches 301..400 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_pickaxe"}}
-execute if score #aspects aspectlib.temp matches 401..500 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_hoe"}}
+execute if score #aspects aspectlib.temp matches 1..200 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_axe"}}
+execute if score #aspects aspectlib.temp matches 201..300 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_shovel"}}
+execute if score #aspects aspectlib.temp matches 301..400 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_pickaxe"}}
+execute if score #aspects aspectlib.temp matches 401..500 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_hoe"}}
 ## Jokes
-execute if score #aspects aspectlib.temp matches 993..994 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:rotten_flesh"}}
-execute if score #aspects aspectlib.temp matches 995..996 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:axolotl_bucket"}}
-execute if score #aspects aspectlib.temp matches 997..998 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:glow_ink_sac"}}
-execute if score #aspects aspectlib.temp matches 999..1000 run return run item modify entity @s weapon.mainhand {function:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_apple"}}
+execute if score #aspects aspectlib.temp matches 993..994 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:rotten_flesh"}}
+execute if score #aspects aspectlib.temp matches 995..996 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:axolotl_bucket"}}
+execute if score #aspects aspectlib.temp matches 997..998 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:glow_ink_sac"}}
+execute if score #aspects aspectlib.temp matches 999..1000 run return run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:item_model":"minecraft:golden_apple"}}

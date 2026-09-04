@@ -1,19 +1,22 @@
-[
-    {
-        "condition": "minecraft:location_check",
-        "predicate": {
-            "structures": "minecraft:end_city"
-        }
-    },
-    {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-            "equipment": {
-                "mainhand": {
-                    "items": "#minecraft:shulker_boxes"
+{
+    "type": "minecraft:all_of",
+    "terms": [
+        {
+            "type": "minecraft:location_check",
+            "predicate": {
+                "structures": "minecraft:end_city"
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "equipment": {
+                    "mainhand": {
+                        "items": "#minecraft:shulker_boxes"
+                    }
                 }
             }
         }
-    }
-]
+    ]
+}

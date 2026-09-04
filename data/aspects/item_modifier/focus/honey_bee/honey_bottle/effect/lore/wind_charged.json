@@ -1,18 +1,21 @@
-[
-  {
-    "function": "minecraft:set_lore",
-    "lore": [
-      {
-        "translate": "effect.minecraft.wind_charged",
-        "extra": [
-          {
-            "text": " (00:45)"
-          }
-        ],
-        "color": "red",
-        "italic": false
-      }
-    ],
-    "mode": "replace_all"
-  }
-]
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_lore",
+            "lore": [
+                {
+                    "translate": "effect.minecraft.wind_charged",
+                    "extra": [
+                        {
+                            "text": " (00:45)"
+                        }
+                    ],
+                    "color": "red",
+                    "italic": false
+                }
+            ],
+            "mode": "replace_all"
+        }
+    ]
+}

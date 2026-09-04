@@ -1,12 +1,9 @@
 {
-    "condition": "minecraft:any_of",
+    "type": "minecraft:any_of",
     "terms": [
+        "aspectlib:status_effect/invisibility/any",
         {
-            "condition": "minecraft:reference",
-            "name": "aspectlib:status_effect/invisibility/any"
-        },
-        {
-            "condition": "minecraft:entity_properties",
+            "type": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
                 "nbt": "{Invisible:1b}"

@@ -51,9 +51,9 @@
         "minecraft:location_changed": [
             {
                 "requirements": {
-                    "condition": "minecraft:inverted",
+                    "type": "minecraft:inverted",
                     "term": {
-                        "condition": "minecraft:location_check",
+                        "type": "minecraft:location_check",
                         "predicate": {
                             "block": {
                                 "blocks": "#aspects:aspect/feline/ignores_extra_safe_fall_distance"
@@ -71,9 +71,9 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:inverted",
+                    "type": "minecraft:inverted",
                     "term": {
-                        "condition": "minecraft:location_check",
+                        "type": "minecraft:location_check",
                         "predicate": {
                             "block": {
                                 "blocks": "#aspects:aspect/feline/ignores_extra_safe_fall_distance"
@@ -91,7 +91,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                         "flags": {
@@ -121,10 +121,10 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:any_of",
+                    "type": "minecraft:any_of",
                     "terms": [
                         {
-                            "condition": "minecraft:location_check",
+                            "type": "minecraft:location_check",
                             "predicate": {
                                 "fluid": {
                                     "fluids": "#minecraft:water"
@@ -132,7 +132,7 @@
                             }
                         },
                         {
-                            "condition": "minecraft:location_check",
+                            "type": "minecraft:location_check",
                             "predicate": {
                                 "block": {
                                     "blocks": "#aspectlib:contains_water"
@@ -163,23 +163,23 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:weather_check",
+                            "type": "minecraft:weather_check",
                             "raining": true
                         },
                         {
-                            "condition": "minecraft:location_check",
+                            "type": "minecraft:location_check",
                             "predicate": {
                                 "dimension": "minecraft:overworld",
                                 "can_see_sky": true
                             }
                         },
                         {
-                            "condition": "minecraft:inverted",
+                            "type": "minecraft:inverted",
                             "term": {
-                                "condition": "minecraft:location_check",
+                                "type": "minecraft:location_check",
                                 "predicate": {
                                     "biomes": "#aspectlib:no_rain"
                                 }
@@ -199,7 +199,7 @@
         "minecraft:tick": [
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                         "periodic_tick": 100
@@ -212,7 +212,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                         "flags": {

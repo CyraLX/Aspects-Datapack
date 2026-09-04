@@ -1,13 +1,7 @@
 {
-    "condition": "minecraft:any_of",
+    "type": "minecraft:any_of",
     "terms": [
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/is_in_mainhand"
-        },
-        {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage/is_in_offhand"
-        }
+        "aspects:item/essence_cage/is_in_mainhand",
+        "aspects:item/essence_cage/is_in_offhand"
     ]
 }

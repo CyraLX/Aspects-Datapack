@@ -1,7 +1,7 @@
 # Base item upgrade
 $item modify entity @s weapon.mainhand aspects:evergrowing_blade/upgrade/$(level)/base
 # Enchantments Pattern Variants upgrade
-$execute if score #aspects aspects.evergrowing_blade.level matches 2 run item modify entity @s weapon.mainhand {function:"minecraft:set_custom_data",tag:{aspects:{evergrowing_blade:{variant: $(variant)}}}}
+$execute if score #aspects aspects.evergrowing_blade.level matches 2 run item modify entity @s weapon.mainhand {type:"minecraft:set_custom_data",tag:{aspects:{evergrowing_blade:{variant: $(variant)}}}}
 $execute if score #aspects aspects.evergrowing_blade.level matches 2 run item modify entity @s weapon.mainhand aspects:evergrowing_blade/upgrade/2/variant/$(variant)
 $execute if score #aspects aspects.evergrowing_blade.level matches 7 run item modify entity @s weapon.mainhand aspects:evergrowing_blade/upgrade/7/variant/$(variant)
 

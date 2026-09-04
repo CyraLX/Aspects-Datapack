@@ -31,11 +31,11 @@
         "minecraft:damage_immunity": [
             {
                 "requirements": {
-                    "condition": "minecraft:damage_source_properties",
+                    "type": "minecraft:damage_source_properties",
                     "predicate": {
                         "tags": [
                             {
-                                "id": "aspects:aspect/infernal/fire_immune",
+                                "id": "#aspects:aspect/infernal/fire_immune",
                                 "expected": true
                             }
                         ]
@@ -45,21 +45,21 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:damage_source_properties",
+                            "type": "minecraft:damage_source_properties",
                             "predicate": {
                                 "tags": [
                                     {
-                                        "id": "minecraft:is_fall",
+                                        "id": "#minecraft:is_fall",
                                         "expected": true
                                     }
                                 ]
                             }
                         },
                         {
-                            "condition": "minecraft:location_check",
+                            "type": "minecraft:location_check",
                             "predicate": {
                                 "fluid": {
                                     "fluids": "#minecraft:lava"
@@ -74,9 +74,9 @@
         "minecraft:location_changed": [
             {
                 "requirements": {
-                    "condition": "minecraft:inverted",
+                    "type": "minecraft:inverted",
                     "term": {
-                        "condition": "minecraft:entity_properties",
+                        "type": "minecraft:entity_properties",
                         "entity": "this",
                         "predicate": {
                             "flags": {
@@ -95,7 +95,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                         "flags": {
@@ -115,10 +115,10 @@
         "minecraft:post_attack": [
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "flags": {
@@ -127,7 +127,7 @@
                             }
                         },
                         {
-                            "condition": "minecraft:damage_source_properties",
+                            "type": "minecraft:damage_source_properties",
                             "predicate": {
                                 "is_direct": true
                             }
@@ -145,17 +145,17 @@
         "minecraft:tick": [
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 19
                             }
                         },
                         {
-                            "condition": "minecraft:entity_scores",
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
                             "scores": {
                                 "aspectlib.is_submerged_lava": 1
@@ -170,7 +170,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                         "minecraft:type_specific/player": {
@@ -189,7 +189,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:entity_scores",
+                    "type": "minecraft:entity_scores",
                     "entity": "this",
                     "scores": {
                         "aspects.infernal.steal_fire": {
@@ -213,17 +213,17 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:all_of",
+                    "type": "minecraft:all_of",
                     "terms": [
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "periodic_tick": 220
                             }
                         },
                         {
-                            "condition": "minecraft:entity_properties",
+                            "type": "minecraft:entity_properties",
                             "entity": "this",
                             "predicate": {
                                 "flags": {
@@ -232,13 +232,13 @@
                             }
                         },
                         {
-                            "condition": "minecraft:any_of",
+                            "type": "minecraft:any_of",
                             "terms": [
                                 {
-                                    "condition": "minecraft:all_of",
+                                    "type": "minecraft:all_of",
                                     "terms": [
                                         {
-                                            "condition": "minecraft:entity_properties",
+                                            "type": "minecraft:entity_properties",
                                             "entity": "this",
                                             "predicate": {
                                                 "equipment": {
@@ -249,9 +249,9 @@
                                             }
                                         },
                                         {
-                                            "condition": "minecraft:inverted",
+                                            "type": "minecraft:inverted",
                                             "term": {
-                                                "condition": "minecraft:entity_properties",
+                                                "type": "minecraft:entity_properties",
                                                 "entity": "this",
                                                 "predicate": {
                                                     "equipment": {
@@ -273,10 +273,10 @@
                                     ]
                                 },
                                 {
-                                    "condition": "minecraft:all_of",
+                                    "type": "minecraft:all_of",
                                     "terms": [
                                         {
-                                            "condition": "minecraft:entity_properties",
+                                            "type": "minecraft:entity_properties",
                                             "entity": "this",
                                             "predicate": {
                                                 "equipment": {
@@ -287,9 +287,9 @@
                                             }
                                         },
                                         {
-                                            "condition": "minecraft:inverted",
+                                            "type": "minecraft:inverted",
                                             "term": {
-                                                "condition": "minecraft:entity_properties",
+                                                "type": "minecraft:entity_properties",
                                                 "entity": "this",
                                                 "predicate": {
                                                     "equipment": {

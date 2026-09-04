@@ -1,0 +1,230 @@
+{
+    "description": {
+        "translate": "aspect",
+        "extra": [
+            ": ",
+            {
+                "translate": "aspect.aspects.feline",
+                "color": "#f96600",
+                "shadow_color": -12707584
+            }
+        ]
+    },
+    "supported_items": "minecraft:jigsaw",
+    "weight": 1,
+    "max_level": 1,
+    "min_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "anvil_cost": 0,
+    "slots": [
+        "body"
+    ],
+    "effects": {
+        "minecraft:prevent_equipment_drop": {},
+        "minecraft:prevent_armor_change": {},
+        "minecraft:attributes": [
+            {
+                "attribute": "minecraft:scale",
+                "id": "aspects:feline/scale",
+                "amount": -0.1,
+                "operation": "add_multiplied_base"
+            },
+            {
+                "attribute": "minecraft:max_health",
+                "id": "aspects:feline/max_health",
+                "amount": -0.1,
+                "operation": "add_multiplied_base"
+            },
+            {
+                "attribute": "minecraft:block_break_speed",
+                "id": "aspects:feline/block_break_speed",
+                "amount": -0.2,
+                "operation": "add_multiplied_base"
+            }
+        ],
+        "minecraft:location_changed": [
+            {
+                "requirements": {
+                    "condition": "minecraft:inverted",
+                    "term": {
+                        "condition": "minecraft:location_check",
+                        "predicate": {
+                            "block": {
+                                "blocks": "#aspects:aspect/feline/ignores_extra_safe_fall_distance"
+                            }
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:attribute",
+                    "id": "aspects:feline/falling_safe_fall_distance_base",
+                    "attribute": "minecraft:safe_fall_distance",
+                    "operation": "add_value",
+                    "amount": 9
+                }
+            },
+            {
+                "requirements": {
+                    "condition": "minecraft:inverted",
+                    "term": {
+                        "condition": "minecraft:location_check",
+                        "predicate": {
+                            "block": {
+                                "blocks": "#aspects:aspect/feline/ignores_extra_safe_fall_distance"
+                            }
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:attribute",
+                    "id": "aspects:feline/falling_safe_fall_distance_multiplier",
+                    "attribute": "minecraft:safe_fall_distance",
+                    "operation": "add_multiplied_base",
+                    "amount": 1
+                }
+            },
+            {
+                "requirements": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "flags": {
+                            "is_sprinting": true
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:all_of",
+                    "effects": [
+                        {
+                            "type": "minecraft:attribute",
+                            "attribute": "minecraft:movement_speed",
+                            "id": "aspects:feline/sprinting_movement_speed",
+                            "amount": 0.2,
+                            "operation": "add_multiplied_base"
+                        },
+                        {
+                            "type": "minecraft:attribute",
+                            "attribute": "minecraft:jump_strength",
+                            "id": "aspects:feline/sprinting_jump_strength",
+                            "amount": 0.25,
+                            "operation": "add_multiplied_base"
+                        }
+                    ]
+                }
+            },
+            {
+                "requirements": {
+                    "condition": "minecraft:any_of",
+                    "terms": [
+                        {
+                            "condition": "minecraft:location_check",
+                            "predicate": {
+                                "fluid": {
+                                    "fluids": "#minecraft:water"
+                                }
+                            }
+                        },
+                        {
+                            "condition": "minecraft:location_check",
+                            "predicate": {
+                                "block": {
+                                    "blocks": "#aspectlib:contains_water"
+                                }
+                            }
+                        }
+                    ]
+                },
+                "effect": {
+                    "type": "minecraft:all_of",
+                    "effects": [
+                        {
+                            "type": "minecraft:attribute",
+                            "attribute": "minecraft:movement_speed",
+                            "id": "aspects:feline/soaked_reduced_movement_speed",
+                            "amount": -0.75,
+                            "operation": "add_multiplied_base"
+                        },
+                        {
+                            "type": "minecraft:attribute",
+                            "attribute": "minecraft:water_movement_efficiency",
+                            "id": "aspects:feline/soaked_reduced_water_movement_efficiency",
+                            "amount": -0.25,
+                            "operation": "add_multiplied_base"
+                        }
+                    ]
+                }
+            },
+            {
+                "requirements": {
+                    "condition": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "condition": "minecraft:weather_check",
+                            "raining": true
+                        },
+                        {
+                            "condition": "minecraft:location_check",
+                            "predicate": {
+                                "dimension": "minecraft:overworld",
+                                "can_see_sky": true
+                            }
+                        },
+                        {
+                            "condition": "minecraft:inverted",
+                            "term": {
+                                "condition": "minecraft:location_check",
+                                "predicate": {
+                                    "biomes": "#aspectlib:no_rain"
+                                }
+                            }
+                        }
+                    ]
+                },
+                "effect": {
+                    "type": "minecraft:attribute",
+                    "attribute": "minecraft:movement_speed",
+                    "id": "aspects:feline/wet_reduced_movement_speed",
+                    "amount": -0.4,
+                    "operation": "add_multiplied_base"
+                }
+            }
+        ],
+        "minecraft:tick": [
+            {
+                "requirements": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "periodic_tick": 100
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "aspects:aspect/feline/give_night_vision"
+                }
+            },
+            {
+                "requirements": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "flags": {
+                            "is_on_ground": true
+                        }
+                    }
+                },
+                "effect": {
+                    "type": "minecraft:run_function",
+                    "function": "aspects:item/focus/feline/jump_reset"
+                }
+            }
+        ]
+    }
+}

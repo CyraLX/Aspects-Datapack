@@ -21,43 +21,50 @@
     "effects": {
         "minecraft:tick": [
             {
-                "requirements": [
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "flags": {
-                                "is_flying": false
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "flags": {
+                                    "is_flying": false
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "aspects.aspect_id": 4
+                            }
+                        },
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "aspects.focus.feline.can_jump": {
+                                    "min": 1
+                                }
                             }
                         }
-                    },
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.aspect_id": 4
-                        }
-                    },
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.focus.feline.can_jump": {
-                                "min": 1
-                            }
-                        }
-                    }
-                ],
+                    ]
+                },
                 "effect": {
                     "type": "minecraft:all_of",
                     "effects": [
                         {
                             "type": "minecraft:apply_impulse",
                             "coordinate_scale": [
-                                1, 1, 1
+                                1,
+                                1,
+                                1
                             ],
                             "direction": [
-                                0, 0, 1
+                                0,
+                                0,
+                                1
                             ],
                             "magnitude": 0.916
                         },

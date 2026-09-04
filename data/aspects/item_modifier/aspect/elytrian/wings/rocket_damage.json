@@ -1,15 +1,16 @@
-[
-    {
-        "function": "minecraft:set_damage",
-        "add": true,
-        "damage": -0.015625
-    },
-    {
-        "function": "minecraft:set_damage",
-        "damage": 0,
-        "conditions": [
-            {
-                "condition": "minecraft:entity_properties",
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_damage",
+            "add": true,
+            "damage": -0.015625
+        },
+        {
+            "type": "minecraft:set_damage",
+            "damage": 0,
+            "condition": {
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                     "equipment": {
@@ -25,6 +26,6 @@
                     }
                 }
             }
-        ]
-    }
-]
+        }
+    ]
+}

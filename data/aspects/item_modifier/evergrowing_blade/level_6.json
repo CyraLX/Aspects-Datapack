@@ -1,56 +1,56 @@
-[
-    {
-        "function": "minecraft:reference",
-        "name": "aspects:evergrowing_blade/level_1"
-    },
-    {
-        "function": "minecraft:set_components",
-        "components": {
-            "!minecraft:enchantment_glint_override": {},
-            "minecraft:max_damage": 317
-        }
-    },
-    {
-        "function": "minecraft:set_enchantments",
-        "add": false,
-        "enchantments": {
-            "aspects:evergrowing_blade/mainhand": 6,
-            "minecraft:looting": 2,
-            "minecraft:unbreaking": 2
-        }
-    },
-    {
-        "function": "minecraft:set_custom_data",
-        "tag": {
-            "aspects": {
-                "evergrowing_blade": {
-                    "kill_counter": 512
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        "aspects:evergrowing_blade/level_1",
+        {
+            "type": "minecraft:set_components",
+            "components": {
+                "!minecraft:enchantment_glint_override": {},
+                "minecraft:max_damage": 317
+            }
+        },
+        {
+            "type": "minecraft:set_enchantments",
+            "add": false,
+            "enchantments": {
+                "aspects:evergrowing_blade/mainhand": 6,
+                "minecraft:looting": 2,
+                "minecraft:unbreaking": 2
+            }
+        },
+        {
+            "type": "minecraft:set_custom_data",
+            "tag": {
+                "aspects": {
+                    "evergrowing_blade": {
+                        "kill_counter": 512
+                    }
                 }
             }
+        },
+        {
+            "type": "minecraft:set_lore",
+            "entity": "this",
+            "mode": "replace_section",
+            "offset": 0,
+            "size": 1,
+            "lore": [
+                {
+                    "translate": "item.aspects.evergrowing_blade.kill_counter",
+                    "italic": false,
+                    "color": "#9966CC",
+                    "with": [
+                        {
+                            "translate": "item.aspects.evergrowing_blade.kill_counter.format_progress",
+                            "color": "#20c3ce",
+                            "with": [
+                                "512",
+                                "1024"
+                            ]
+                        }
+                    ]
+                }
+            ]
         }
-    },
-    {
-        "function": "minecraft:set_lore",
-        "entity": "this",
-        "mode": "replace_section",
-        "offset": 0,
-        "size": 1,
-        "lore": [
-            {
-                "translate": "item.aspects.evergrowing_blade.kill_counter",
-                "italic": false,
-                "color": "#9966CC",
-                "with": [
-                    {
-                        "translate": "item.aspects.evergrowing_blade.kill_counter.format_progress",
-                        "color": "#20c3ce",
-                        "with": [
-                            "512",
-                            "1024"
-                        ]
-                    }
-                ]
-            }
-        ]
-    }
-]
+    ]
+}

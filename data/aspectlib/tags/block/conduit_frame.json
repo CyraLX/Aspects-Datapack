@@ -1,6 +1,10 @@
 {
     "values": [
         {
+            "id": "#minecraft:conduit_effect_block",
+            "required": false
+        },
+        {
             "id": "minecraft:prismarine",
             "required": false
         },
@@ -10,6 +14,10 @@
         },
         {
             "id": "minecraft:dark_prismarine",
+            "required": false
+        },
+        {
+            "id": "minecraft:sea_lantern",
             "required": false
         }
     ]

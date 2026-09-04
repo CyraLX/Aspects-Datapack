@@ -7,7 +7,7 @@
         "has_the_recipe": {
             "trigger": "minecraft:recipe_unlocked",
             "conditions": {
-                "recipe": "aspects:evergrowing_blade"
+                "recipes": "aspects:evergrowing_blade"
             }
         }
     },

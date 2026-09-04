@@ -14,29 +14,27 @@
 						"per_level_above_first": 2.5
 					}
 				},
-				"requirements": [
-					{
-						"condition": "minecraft:any_of",
-						"terms": [
-							{
-								"condition": "minecraft:entity_properties",
-								"entity": "this",
-								"predicate": {
-									"minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
-								}
-							},
-							{
-								"condition": "minecraft:entity_scores",
-								"entity": "this",
-								"scores": {
-									"aspects.aspect_group.sensitive_to_bane_of_arthropods": {
-										"min": 1
-									}
+				"requirements": {
+					"type": "minecraft:any_of",
+					"terms": [
+						{
+							"type": "minecraft:entity_properties",
+							"entity": "this",
+							"predicate": {
+								"minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
+							}
+						},
+						{
+							"type": "minecraft:entity_scores",
+							"entity": "this",
+							"scores": {
+								"aspects.aspect_group.sensitive_to_bane_of_arthropods": {
+									"min": 1
 								}
 							}
-						]
-					}
-				]
+						}
+					]
+				}
 			}
 		],
 		"minecraft:post_attack": [
@@ -56,20 +54,20 @@
 				},
 				"enchanted": "attacker",
 				"requirements": {
-					"condition": "minecraft:all_of",
+					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"condition": "minecraft:any_of",
+							"type": "minecraft:any_of",
 							"terms": [
 								{
-									"condition": "minecraft:entity_properties",
+									"type": "minecraft:entity_properties",
 									"entity": "this",
 									"predicate": {
 										"minecraft:entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
 									}
 								},
 								{
-									"condition": "minecraft:entity_scores",
+									"type": "minecraft:entity_scores",
 									"entity": "this",
 									"scores": {
 										"aspects.aspect_group.sensitive_to_bane_of_arthropods": {
@@ -80,7 +78,7 @@
 							]
 						},
 						{
-							"condition": "minecraft:damage_source_properties",
+							"type": "minecraft:damage_source_properties",
 							"predicate": {
 								"is_direct": true
 							}
@@ -116,20 +114,18 @@
 				"target": "effects.\"minecraft:damage\"[0].requirements",
 				"source": {
 					"type": "value",
-					"value": [
-						{
-							"condition": "minecraft:any_of",
-							"terms": [
-								{
-									"condition": "minecraft:entity_properties",
-									"entity": "this",
-									"predicate": {
-										"type": "#minecraft:sensitive_to_bane_of_arthropods"
-									}
+					"value": {
+						"type": "minecraft:any_of",
+						"terms": [
+							{
+								"type": "minecraft:entity_properties",
+								"entity": "this",
+								"predicate": {
+									"type": "#minecraft:sensitive_to_bane_of_arthropods"
 								}
-							]
-						}
-					]
+							}
+						]
+					}
 				}
 			},
 			{
@@ -149,10 +145,10 @@
 				"source": {
 					"type": "value",
 					"value": {
-						"condition": "minecraft:any_of",
+						"type": "minecraft:any_of",
 						"terms": [
 							{
-								"condition": "minecraft:entity_properties",
+								"type": "minecraft:entity_properties",
 								"entity": "this",
 								"predicate": {
 									"type": "#minecraft:sensitive_to_bane_of_arthropods"

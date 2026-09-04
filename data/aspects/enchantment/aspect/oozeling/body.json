@@ -93,11 +93,11 @@
         "minecraft:damage_immunity": [
             {
                 "requirements": {
-                    "condition": "damage_source_properties",
+                    "type": "damage_source_properties",
                     "predicate": {
                         "tags": [
                             {
-                                "id": "minecraft:is_fall",
+                                "id": "#minecraft:is_fall",
                                 "expected": true
                             }
                         ]

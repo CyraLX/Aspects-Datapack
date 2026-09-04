@@ -1,0 +1,14 @@
+{
+    "condition": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+        "effects": {
+            "minecraft:levitation": {
+                "duration": {
+                    "max": 20
+                },
+                "visible": false
+            }
+        }
+    }
+}

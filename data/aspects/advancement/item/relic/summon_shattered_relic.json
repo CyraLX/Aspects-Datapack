@@ -3,21 +3,14 @@
         "player_killed_player_aspect": {
             "trigger": "minecraft:entity_killed_player",
             "conditions": {
-                "entity": [
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "minecraft:entity_type": "minecraft:player"
-                        }
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_type": "minecraft:player"
                     }
-                ],
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/any_score"
-                    }
-                ]
+                },
+                "player": "aspects:aspect/any_score"
             }
         }
     },

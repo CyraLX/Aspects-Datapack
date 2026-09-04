@@ -1,14 +1,11 @@
 {
-    "condition": "minecraft:all_of",
+    "type": "minecraft:all_of",
     "terms": [
+        "aspects:item/essence_cage_awakened/is_in_offhand",
         {
-            "condition": "minecraft:reference",
-            "name": "aspects:item/essence_cage_awakened/is_in_offhand"
-        },
-        {
-            "condition": "minecraft:inverted",
+            "type": "minecraft:inverted",
             "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                     "equipment": {

@@ -2,6 +2,10 @@
     "replace": false,
     "values": [
         {
+            "id": "#minecraft:blocks_motion",
+            "required": false
+        },
+        {
             "id": "minecraft:amethyst_cluster",
             "required": false
         },

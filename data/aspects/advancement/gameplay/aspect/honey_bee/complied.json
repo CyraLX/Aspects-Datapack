@@ -31,12 +31,7 @@
         "gave_spiked_honey": {
             "trigger": "minecraft:thrown_item_picked_up_by_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/honey_bee/is_active"
-                    }
-                ],
+                "player": "aspects:aspect/honey_bee/is_active",
                 "item": {
                     "predicates": {
                         "minecraft:custom_data": {

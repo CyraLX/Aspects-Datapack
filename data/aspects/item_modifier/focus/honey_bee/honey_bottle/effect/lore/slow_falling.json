@@ -1,18 +1,21 @@
-[
-  {
-    "function": "minecraft:set_lore",
-    "lore": [
-      {
-        "translate": "effect.minecraft.slow_falling",
-        "extra": [
-          {
-            "text": " (01:00)"
-          }
-        ],
-        "color": "blue",
-        "italic": false
-      }
-    ],
-    "mode": "replace_all"
-  }
-]
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_lore",
+            "lore": [
+                {
+                    "translate": "effect.minecraft.slow_falling",
+                    "extra": [
+                        {
+                            "text": " (01:00)"
+                        }
+                    ],
+                    "color": "blue",
+                    "italic": false
+                }
+            ],
+            "mode": "replace_all"
+        }
+    ]
+}

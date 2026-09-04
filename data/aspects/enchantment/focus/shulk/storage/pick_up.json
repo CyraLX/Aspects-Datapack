@@ -20,24 +20,27 @@
     "effects": {
         "minecraft:hit_block": [
             {
-                "requirements": [
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "flags": {
-                                "is_sneaking": true
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "flags": {
+                                    "is_sneaking": true
+                                }
+                            }
+                        },
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "aspects.aspect_id": 3
                             }
                         }
-                    },
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.aspect_id": 3
-                        }
-                    }
-                ],
+                    ]
+                },
                 "effect": {
                     "type": "minecraft:run_function",
                     "function": "aspects:item/focus/shulk/storage/pick_up"

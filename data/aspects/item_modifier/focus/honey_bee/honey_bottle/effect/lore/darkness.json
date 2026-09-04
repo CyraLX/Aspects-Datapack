@@ -1,18 +1,21 @@
-[
-  {
-    "function": "minecraft:set_lore",
-    "lore": [
-      {
-        "translate": "effect.minecraft.darkness",
-        "extra": [
-          {
-            "text": " (00:22)"
-          }
-        ],
-        "color": "red",
-        "italic": false
-      }
-    ],
-    "mode": "replace_all"
-  }
-]
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_lore",
+            "lore": [
+                {
+                    "translate": "effect.minecraft.darkness",
+                    "extra": [
+                        {
+                            "text": " (00:22)"
+                        }
+                    ],
+                    "color": "red",
+                    "italic": false
+                }
+            ],
+            "mode": "replace_all"
+        }
+    ]
+}

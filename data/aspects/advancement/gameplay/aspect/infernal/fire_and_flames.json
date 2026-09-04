@@ -21,22 +21,14 @@
         "kill_entity_while_on_fire": {
             "trigger": "minecraft:player_killed_entity",
             "conditions": {
-                "player": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspects:aspect/infernal/is_active"
-                    },
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspectlib:flags/is_on_fire"
-                    }
-                ],
-                "entity": [
-                    {
-                        "condition": "minecraft:reference",
-                        "name": "aspectlib:flags/is_on_fire"
-                    }
-                ]
+                "player": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        "aspects:aspect/infernal/is_active",
+                        "aspectlib:flags/is_on_fire"
+                    ]
+                },
+                "entity": "aspectlib:flags/is_on_fire"
             }
         }
     },

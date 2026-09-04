@@ -1,72 +1,72 @@
-[
-    {
-        "function": "minecraft:reference",
-        "name": "aspects:wings_dummy"
-    },
-    {
-        "function": "minecraft:set_components",
-        "components": {
-            "minecraft:item_model": "aspects:wings/honey_bee",
-            "minecraft:unbreakable": {},
-            "minecraft:equippable": {
-                "slot": "chest",
-                "asset_id": "aspects:wings/honey_bee",
-                "damage_on_hurt": false,
-                "dispensable": false,
-                "swappable": false,
-                "equip_on_interact": false
-            },
-            "minecraft:enchantments": {
-                "aspects:aspect/honey_bee/wings": 1
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        "aspects:wings_dummy",
+        {
+            "type": "minecraft:set_components",
+            "components": {
+                "minecraft:item_model": "aspects:wings/honey_bee",
+                "minecraft:unbreakable": {},
+                "minecraft:equippable": {
+                    "slot": "chest",
+                    "asset_id": "aspects:wings/honey_bee",
+                    "damage_on_hurt": false,
+                    "dispensable": false,
+                    "swappable": false,
+                    "equip_on_interact": false
+                },
+                "minecraft:enchantments": {
+                    "aspects:aspect/honey_bee/wings": 1
+                }
             }
+        },
+        {
+            "type": "minecraft:set_name",
+            "entity": "this",
+            "target": "item_name",
+            "name": [
+                {
+                    "translate": "item.aspects.wings.honey_bee"
+                }
+            ]
+        },
+        {
+            "type": "minecraft:set_lore",
+            "entity": "this",
+            "mode": "replace_all",
+            "lore": [
+                "",
+                {
+                    "translate": "item.modifiers.chest",
+                    "color": "gray",
+                    "italic": false
+                },
+                {
+                    "text": "+4 ",
+                    "color": "blue",
+                    "italic": false,
+                    "extra": [
+                        {
+                            "translate": "attribute.name.armor"
+                        }
+                    ]
+                },
+                {
+                    "text": "-100% ",
+                    "color": "blue",
+                    "italic": false,
+                    "extra": [
+                        {
+                            "translate": "attribute.name.fall_damage_multiplier"
+                        }
+                    ]
+                },
+                {
+                    "translate": "item.aspects.wings.honey_bee.low_gravity",
+                    "color": "blue",
+                    "italic": false
+                }
+            ]
         }
-    },
-    {
-        "function": "minecraft:set_name",
-        "entity": "this",
-        "target": "item_name",
-        "name": [
-            {
-                "translate": "item.aspects.wings.honey_bee"
-            }
-        ]
-    },
-    {
-        "function": "minecraft:set_lore",
-        "entity": "this",
-        "mode": "replace_all",
-        "lore": [
-            "",
-            {
-                "translate": "item.modifiers.chest",
-                "color": "gray",
-                "italic": false
-            },
-            {
-                "text": "+4 ",
-                "color": "blue",
-                "italic": false,
-                "extra": [
-                    {
-                        "translate": "attribute.name.armor"
-                    }
-                ]
-            },
-            {
-                "text": "-100% ",
-                "color": "blue",
-                "italic": false,
-                "extra": [
-                    {
-                        "translate": "attribute.name.fall_damage_multiplier"
-                    }
-                ]
-            },
-            {
-                "translate": "item.aspects.wings.honey_bee.low_gravity",
-                "color": "blue",
-                "italic": false
-            }
-        ]
-    }
-]
+    ]
+}

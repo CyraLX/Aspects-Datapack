@@ -21,38 +21,41 @@
     "effects": {
         "minecraft:tick": [
             {
-                "requirements": [
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.aspect_id": 6
-                        }
-                    },
-                    {
-                        "condition": "minecraft:inverted",
-                        "term": {
-                            "condition": "minecraft:entity_properties",
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
-                            "predicate": {
-                                "equipment": {
-                                    "offhand": {
-                                        "items": "#aspects:aspect/elytrian/wings_dye_any"
+                            "scores": {
+                                "aspects.aspect_id": 6
+                            }
+                        },
+                        {
+                            "type": "minecraft:inverted",
+                            "term": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "equipment": {
+                                        "offhand": {
+                                            "items": "#aspects:aspect/elytrian/wings_dye_any"
+                                        }
                                     }
                                 }
                             }
-                        }
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "flags": {
-                                "is_fall_flying": false
+                        },
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "flags": {
+                                    "is_fall_flying": false
+                                }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "effect": {
                     "type": "minecraft:explode",
                     "attribute_to_user": false,
@@ -70,48 +73,55 @@
                 }
             },
             {
-                "requirements": [
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.aspect_id": 6
-                        }
-                    },
-                    {
-                        "condition": "minecraft:inverted",
-                        "term": {
-                            "condition": "minecraft:entity_properties",
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_scores",
                             "entity": "this",
-                            "predicate": {
-                                "equipment": {
-                                    "offhand": {
-                                        "items": "#aspects:aspect/elytrian/wings_dye_any"
+                            "scores": {
+                                "aspects.aspect_id": 6
+                            }
+                        },
+                        {
+                            "type": "minecraft:inverted",
+                            "term": {
+                                "type": "minecraft:entity_properties",
+                                "entity": "this",
+                                "predicate": {
+                                    "equipment": {
+                                        "offhand": {
+                                            "items": "#aspects:aspect/elytrian/wings_dye_any"
+                                        }
                                     }
                                 }
                             }
-                        }
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "flags": {
-                                "is_fall_flying": true
+                        },
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "flags": {
+                                    "is_fall_flying": true
+                                }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "effect": {
                     "type": "minecraft:all_of",
                     "effects": [
                         {
                             "type": "minecraft:apply_impulse",
                             "coordinate_scale": [
-                                1, 0.5, 1
+                                1,
+                                0.5,
+                                1
                             ],
                             "direction": [
-                                0, 0, 1
+                                0,
+                                0,
+                                1
                             ],
                             "magnitude": 0.916
                         },
@@ -125,26 +135,29 @@
                 }
             },
             {
-                "requirements": [
-                    {
-                        "condition": "minecraft:entity_scores",
-                        "entity": "this",
-                        "scores": {
-                            "aspects.aspect_id": 6
-                        }
-                    },
-                    {
-                        "condition": "minecraft:entity_properties",
-                        "entity": "this",
-                        "predicate": {
-                            "equipment": {
-                                "offhand": {
-                                    "items": "#aspects:aspect/elytrian/wings_dye_any"
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:entity_scores",
+                            "entity": "this",
+                            "scores": {
+                                "aspects.aspect_id": 6
+                            }
+                        },
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "equipment": {
+                                    "offhand": {
+                                        "items": "#aspects:aspect/elytrian/wings_dye_any"
+                                    }
                                 }
                             }
                         }
-                    }
-                ],
+                    ]
+                },
                 "effect": {
                     "type": "minecraft:run_function",
                     "function": "aspects:item/focus/elytrian/activate_offhand"

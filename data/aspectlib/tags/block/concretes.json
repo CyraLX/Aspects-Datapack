@@ -1,6 +1,18 @@
 {
     "values": [
         {
+            "id": "#minecraft:concrete",
+            "required": false
+        },
+        {
+            "id": "#minecraft:concrete_slabs",
+            "required": false
+        },
+        {
+            "id": "#minecraft:concrete_stairs",
+            "required": false
+        },
+        {
             "id": "minecraft:red_concrete",
             "required": false
         },

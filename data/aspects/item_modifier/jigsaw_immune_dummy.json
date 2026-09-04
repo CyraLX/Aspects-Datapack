@@ -1,14 +1,14 @@
-[
-    {
-        "function": "minecraft:reference",
-        "name": "aspects:jigsaw_dummy"
-    },
-    {
-        "function": "minecraft:set_components",
-        "components": {
-            "minecraft:damage_resistant": {
-                "types": "#aspects:special_item_damage_immune"
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        "aspects:jigsaw_dummy",
+        {
+            "type": "minecraft:set_components",
+            "components": {
+                "minecraft:damage_resistant": {
+                    "types": "#aspects:special_item_damage_immune"
+                }
             }
         }
-    }
-]
+    ]
+}
