@@ -1,7 +1,7 @@
 {
     "type": "minecraft:sequence",
     "functions": [
-        "aspects:jigsaw_immune_dummy",
+        "aspects:poisonous_potato_immune_dummy",
         {
             "type": "minecraft:set_components",
             "components": {

@@ -61,7 +61,7 @@
         {
             "type": "minecraft:item",
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:awakened_essence_cage",
@@ -116,7 +116,7 @@
         {
             "type": "minecraft:item",
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:aspect/rotten",
@@ -190,7 +190,7 @@
         {
             "type": "minecraft:item",
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:focus/rotten",

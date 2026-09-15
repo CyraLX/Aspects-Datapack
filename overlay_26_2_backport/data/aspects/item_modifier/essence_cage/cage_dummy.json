@@ -1,7 +1,7 @@
 [
     {
         "function": "minecraft:reference",
-        "name": "aspects:jigsaw_immune_dummy"
+        "name": "aspects:poisonous_potato_immune_dummy"
     },
     {
         "function": "minecraft:set_components",

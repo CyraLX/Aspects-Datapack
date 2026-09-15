@@ -77,7 +77,7 @@
         {
             "type": "minecraft:item",
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:aspect/arachnid",
@@ -594,7 +594,7 @@
         {
             "type": "minecraft:item",
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:focus/arachnid",

@@ -3,7 +3,7 @@
     "functions": [
         {
             "type": "minecraft:set_item",
-            "item": "minecraft:jigsaw"
+            "item": "minecraft:poisonous_potato"
         },
         {
             "type": "minecraft:set_count",

@@ -4,7 +4,7 @@
     "addition": "minecraft:iron_block",
     "template": "minecraft:sculk_catalyst",
     "result": {
-        "id": "minecraft:jigsaw",
+        "id": "minecraft:poisonous_potato",
         "count": 1,
         "components": {
             "minecraft:rarity": "uncommon",

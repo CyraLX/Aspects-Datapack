@@ -27,7 +27,7 @@
             "type": "minecraft:item",
             "width": 18,
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:essence_cage"
@@ -44,7 +44,7 @@
             "type": "minecraft:item",
             "width": 18,
             "item": {
-                "id": "minecraft:jigsaw",
+                "id": "minecraft:poisonous_potato",
                 "count": 1,
                 "components": {
                     "minecraft:item_model": "aspects:evergrowing_blade",
