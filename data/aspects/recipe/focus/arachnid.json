@@ -55,6 +55,8 @@
                     "minecraft:rarity": "uncommon",
                     "minecraft:enchantment_glint_override": false,
                     "minecraft:item_model": "aspects:focus/arachnid",
+                        "!minecraft:food":{},
+                        "!minecraft:consumable":{},
                     "minecraft:tooltip_display": {
                         "hidden_components": [
                             "minecraft:attribute_modifiers",

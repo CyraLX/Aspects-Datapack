@@ -13,7 +13,9 @@
                         "minecraft:enchantments"
                     ]
                 },
-                "!minecraft:enchantments": {}
+                "!minecraft:enchantments": {},
+                "!minecraft:food": {},
+                "!minecraft:consumable": {}
             }
         }
     ]
