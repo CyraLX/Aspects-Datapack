@@ -35,6 +35,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/oozeling",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 2,
                 "animation": "bow",

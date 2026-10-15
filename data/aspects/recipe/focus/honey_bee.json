@@ -34,6 +34,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/honey_bee",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 1,
                 "animation": "bow",

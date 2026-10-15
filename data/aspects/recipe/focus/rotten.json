@@ -35,6 +35,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/rotten",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 1.5,
                 "animation": "block",

@@ -35,6 +35,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/rascal",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 10,
                 "animation": "bow",

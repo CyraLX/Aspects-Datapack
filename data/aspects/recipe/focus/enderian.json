@@ -35,6 +35,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/enderian",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 1,
                 "animation": "bow",

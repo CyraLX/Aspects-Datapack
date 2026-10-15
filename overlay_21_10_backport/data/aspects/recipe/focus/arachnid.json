@@ -36,6 +36,7 @@
             },
             "!minecraft:enchantments": {},
             "minecraft:item_model": "aspects:focus/arachnid",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 0.3,
                 "animation": "bow",

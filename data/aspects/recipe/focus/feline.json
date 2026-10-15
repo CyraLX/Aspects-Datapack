@@ -35,6 +35,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/feline",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 0.3,
                 "animation": "bow",

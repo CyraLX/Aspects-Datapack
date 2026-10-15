@@ -35,6 +35,7 @@
                 ]
             },
             "minecraft:item_model": "aspects:focus/elytrian",
+            "!minecraft:food": {},
             "minecraft:consumable": {
                 "consume_seconds": 1,
                 "animation": "bow",
